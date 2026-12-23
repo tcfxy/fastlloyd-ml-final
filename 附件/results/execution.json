@@ -1,0 +1,9 @@
+{
+  "python": "3.13.0",
+  "seeds": 100,
+  "iris_sha256": "9ce133ca49ddb86b6e2e50b7ea3e122771cf5d2872bb5e7649276bd190d7edb9",
+  "rows": 1900,
+  "computed_runs": 1800,
+  "delta_for_gaussian": 0.0013305032746090339,
+  "runtime_warnings": {}
+}
